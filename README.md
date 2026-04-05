@@ -86,7 +86,7 @@ I comandi accettati sono:
 * Versione avanzata by Paolo Sambinello, con moltissime funzioni in più e configurazione WEB avanzata. 
 * Collegando diversi sensori opzionali, svolge numerose funzioni aggiuntive.
 * Audio per effetti sonori, orario parlante, sveglia
-* Repository con instruzioni:  https://github.com/paolosambi/ORAQUADRA_NANO_1.5/tree/main/oraQuadra_Nano_Ver_1.5
+* Repository con instruzioni:  https://github.com/paolosambi/ORAQUADRA_NANO_1.5
 
 
 ---
