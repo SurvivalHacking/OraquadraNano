@@ -88,6 +88,10 @@ I comandi accettati sono:
 * Audio per effetti sonori, orario parlante, sveglia
 * Repository con instruzioni:  https://github.com/paolosambi/ORAQUADRA_NANO_1.5
 
+---
+# Progetto interessante alternativo di Nunzio Raciti, che utilizza lo stesso modulo
+https://github.com/davidegat/ESP32-4848S040-Fun 
+
 
 ---
 
